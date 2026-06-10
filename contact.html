@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Book — The Bubble Room</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <script src="js/nav.js"></script>
+
+  <div class="page-header">
+    <div class="eyebrow">Get In Touch</div>
+    <h1>Book Your <em>Appointment</em></h1>
+    <p>Ready to glow? Contact us to schedule your treatment and we'll take care of everything.</p>
+  </div>
+
+  <section class="contact-section">
+    <div class="section-inner">
+      <div class="contact-grid">
+
+        <!-- Info Side -->
+        <div class="contact-info reveal">
+          <h2>Let's Connect <em>Today</em></h2>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div>
+                <h4>Call or WhatsApp</h4>
+                <p><a href="tel:9592770042">959-277-0042</a></p>
+                <p style="font-size:0.8rem; color:var(--text-light); margin-top:0.25rem;">Available for calls and WhatsApp messages</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📸</div>
+              <div>
+                <h4>Instagram</h4>
+                <p><a href="https://www.instagram.com/the.bubbleroom/" target="_blank">@the.bubbleroom</a></p>
+                <p style="font-size:0.8rem; color:var(--text-light); margin-top:0.25rem;">Follow us and send a DM to book</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">💬</div>
+              <div>
+                <h4>WhatsApp Direct</h4>
+                <p><a href="https://wa.me/12016792852">201-679-2852</a></p>
+                <p style="font-size:0.8rem; color:var(--text-light); margin-top:0.25rem;">Quick booking via WhatsApp</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick booking -->
+          <div style="margin-top:2.5rem;">
+            <h3 style="font-family:var(--font-serif); font-size:1.2rem; margin-bottom:1rem;">Quick Book</h3>
+            <div style="display:flex; flex-direction:column; gap:0.75rem;">
+              <a href="https://wa.me/19592770042?text=Hi! I'd like to book an appointment at The Bubble Room." target="_blank" 
+                 style="display:flex; align-items:center; gap:0.75rem; background:#25D366; color:white; padding:0.85rem 1.25rem; border-radius:var(--radius-sm); font-weight:600; transition:all var(--transition-);">
+                💬 Book via WhatsApp
+              </a>
+              <a href="https://www.instagram.com/the.bubbleroom/" target="_blank"
+                 style="display:flex; align-items:center; gap:0.75rem; background:linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); color:white; padding:0.85rem 1.25rem; border-radius:var(--radius-sm); font-weight:600;">
+                📸 Message on Instagram
+              </a>
+            </div>
+          </div>
+
+          <!-- Hours -->
+          <div style="margin-top:2.5rem; background:white; border-radius:var(--radius); padding:1.5rem; box-shadow:var(--shadow); border:1px solid rgba(58,175,169,0.1);">
+            <h3 style="font-family:var(--font-serif); font-size:1.1rem; margin-bottom:1rem; color:var(--teal-dark);">Our Promise</h3>
+            <div style="display:flex; flex-direction:column; gap:0.75rem;">
+              <div style="display:flex; gap:0.75rem; align-items:center;">
+                <span style="color:var(--teal); font-size:1.1rem;">✓</span>
+                <span style="font-size:0.875rem; color:var(--text-light);">Guaranteed hygiene on every service</span>
+              </div>
+              <div style="display:flex; gap:0.75rem; align-items:center;">
+                <span style="color:var(--teal); font-size:1.1rem;">✓</span>
+                <span style="font-size:0.875rem; color:var(--text-light);">High quality products used exclusively</span>
+              </div>
+              <div style="display:flex; gap:0.75rem; align-items:center;">
+                <span style="color:var(--teal); font-size:1.1rem;">✓</span>
+                <span style="font-size:0.875rem; color:var(--text-light);">Expert certified professionals</span>
+              </div>
+              <div style="display:flex; gap:0.75rem; align-items:center;">
+                <span style="color:var(--teal); font-size:1.1rem;">✓</span>
+                <span style="font-size:0.875rem; color:var(--text-light);">Your wellness is our priority</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Side -->
+        <div class="contact-form-card reveal reveal-delay-2">
+          <h3>Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="María" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="García" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service">
+                <option value="">Select a service...</option>
+                <optgroup label="Brows & Lashes">
+                  <option>Brow Shaping</option>
+                  <option>Brow Tinting</option>
+                  <option>Brow Lamination</option>
+                  <option>Eyelash Lifting</option>
+                </optgroup>
+                <optgroup label="Facials">
+                  <option>Deep Cleansing Facial</option>
+                  <option>Hydration Facial</option>
+                  <option>Dermaplaning</option>
+                  <option>BB Glow Treatment</option>
+                  <option>Hyaluron Pen</option>
+                  <option>Acne Treatment (High Frequency)</option>
+                </optgroup>
+                <optgroup label="Waxing">
+                  <option>Basic Bikini Wax ($35)</option>
+                  <option>Brazilian Wax ($55)</option>
+                  <option>Bikini + Lower Abdomen ($75)</option>
+                  <option>Vagifacial ($105)</option>
+                  <option>Underarms Wax ($20)</option>
+                  <option>Legs Wax ($80)</option>
+                  <option>Eyebrow Wax ($12)</option>
+                  <option>Upper Lip Wax ($6)</option>
+                </optgroup>
+                <optgroup label="Advanced Treatments">
+                  <option>Face Lift Treatment</option>
+                  <option>LED Phototherapy</option>
+                  <option>Cupping Massage</option>
+                  <option>Back Exfoliation</option>
+                </optgroup>
+                <optgroup label="Makeup">
+                  <option>Natural Makeup</option>
+                  <option>Glam Makeup</option>
+                  <option>Special Events Makeup</option>
+                </optgroup>
+                <option value="consultation">General Consultation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message or Questions</label>
+              <textarea id="message" placeholder="Tell us about your skin concerns, preferred timing, or any questions..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Book Your Appointment ✦</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL CTA -->
+  <section style="background:var(--off-white); padding:3rem 2rem; text-align:center;">
+    <div style="max-width:600px; margin:0 auto;">
+      <div class="eyebrow">Follow Us</div>
+      <h2 style="font-family:var(--font-serif); font-size:1.8rem; font-weight:300; margin-bottom:0.75rem;">Stay Connected on <em style="font-style:italic; color:var(--teal);">Instagram</em></h2>
+      <p style="color:var(--text-light); margin-bottom:1.5rem;">Follow <strong>@the.bubbleroom</strong> for skin tips, before & afters, promotions, and more.</p>
+      <a href="https://www.instagram.com/the.bubbleroom/" target="_blank" class="btn-primary">📸 Follow @the.bubbleroom</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">The Bubble Room</div>
+        <p>Beauty & Spa Studio — Life is not perfect, but your skin can be.</p>
+        <div class="social-links" style="margin-top:1rem;">
+          <a href="https://www.instagram.com/the.bubbleroom/" target="_blank" class="social-link">📸</a>
+          <a href="https://wa.me/19592770042" target="_blank" class="social-link">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="treatments.html">Advanced Treatments</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="tips.html">Skin Tips</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:9592770042">959-277-0042</a></li>
+          <li><a href="tel:2016792852">201-679-2852</a></li>
+          <li><a href="https://www.instagram.com/the.bubbleroom/">@the.bubbleroom</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 The Bubble Room Beauty & Spa Studio. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

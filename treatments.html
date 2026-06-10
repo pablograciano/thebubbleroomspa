@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Treatments — The Bubble Room</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .treatment-detail {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;
+      align-items: center; margin-bottom: 4rem;
+      padding-bottom: 4rem; border-bottom: 1px solid rgba(58,175,169,0.12);
+    }
+    .treatment-detail:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .treatment-detail.reverse { direction: rtl; }
+    .treatment-detail.reverse > * { direction: ltr; }
+    .treatment-visual-box {
+      background: linear-gradient(135deg, var(--teal-pale), var(--teal-light));
+      border-radius: var(--radius); padding: 3rem 2rem;
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .treatment-visual-box .big-emoji { font-size: 5rem; display: block; margin-bottom: 1rem; }
+    .treatment-visual-box::before {
+      content: ''; position: absolute; top: -20px; right: -20px;
+      width: 120px; height: 120px; border-radius: 50%;
+      background: rgba(58,175,169,0.15);
+    }
+    .treatment-content h3 { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 300; margin-bottom: 0.5rem; }
+    .treatment-content h3 em { font-style: italic; color: var(--teal); }
+    .treatment-content p { color: var(--text-light); line-height: 1.8; margin-bottom: 1rem; }
+    .treatment-areas { margin-top: 1.5rem; }
+    .treatment-areas h4 { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--teal-dark); margin-bottom: 0.75rem; }
+    .areas-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    @media (max-width: 768px) {
+      .treatment-detail, .treatment-detail.reverse { grid-template-columns: 1fr; direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+  <script src="js/nav.js"></script>
+
+  <div class="page-header">
+    <div class="eyebrow">Advanced Care</div>
+    <h1>Specialized <em>Treatments</em></h1>
+    <p>Cutting-edge skin and body treatments performed by certified professionals.</p>
+  </div>
+
+  <section>
+    <div class="section-inner">
+
+      <!-- DERMAPLANING -->
+      <div class="treatment-detail reveal">
+        <div class="treatment-visual-box">
+          <span class="big-emoji">🪮</span>
+          <div class="service-tags" style="justify-content:center;">
+            <span class="tag">Exfoliation</span>
+            <span class="tag">Luminous Skin</span>
+          </div>
+        </div>
+        <div class="treatment-content">
+          <div class="eyebrow">Facial Treatment</div>
+          <h3><em>Dermaplaning</em></h3>
+          <p>Dermaplaning is a way of exfoliation for the skin that favors the production of new cells. Your skin will look luminous and very soft. It reduces the appearance of acne scars and fine wrinkles.</p>
+          <p>It is very effective before applying makeup — the skin will look more uniform and luminous. Results are immediately visible and the treatment has no downtime.</p>
+          <div class="service-tags">
+            <span class="tag">New Cell Production</span>
+            <span class="tag">Reduces Scars</span>
+            <span class="tag">No Downtime</span>
+            <span class="tag">Makeup-Prep</span>
+          </div>
+          <div style="margin-top:1.5rem;"><a href="contact.html" class="btn-primary">Book This Treatment</a></div>
+        </div>
+      </div>
+
+      <!-- BB GLOW -->
+      <div class="treatment-detail reverse reveal">
+        <div class="treatment-visual-box">
+          <span class="big-emoji">✨</span>
+          <div class="service-tags" style="justify-content:center;">
+            <span class="tag">Instant Glow</span>
+            <span class="tag">Anti-Aging</span>
+          </div>
+        </div>
+        <div class="treatment-content">
+          <div class="eyebrow">Skin Brightening</div>
+          <h3><em>BB Glow</em></h3>
+          <p>BB Glow gives you an instantly radiant, glowing complexion. The treatment infuses the skin with antioxidants, vitamins, and anti-aging ingredients for transformative results.</p>
+          <ul style="list-style:disc; padding-left:1.5rem; color:var(--text-light); line-height:2; margin-bottom:1rem;">
+            <li>Instantly radiant and glowing skin</li>
+            <li>Deep skin hydration</li>
+            <li>Reduction of fine lines and wrinkles</li>
+            <li>Reduces dark circles</li>
+            <li>Minimizes blackheads and pores</li>
+            <li>Anti-aging ingredients infusion</li>
+            <li>Evens out imperfections and discoloration</li>
+          </ul>
+          <div style="margin-top:1.5rem;"><a href="contact.html" class="btn-primary">Book This Treatment</a></div>
+        </div>
+      </div>
+
+      <!-- HYALURON -->
+      <div class="treatment-detail reveal">
+        <div class="treatment-visual-box">
+          <span class="big-emoji">💉</span>
+          <div class="service-tags" style="justify-content:center;">
+            <span class="tag">Needle-Free</span>
+            <span class="tag">Hyaluronic Acid</span>
+          </div>
+        </div>
+        <div class="treatment-content">
+          <div class="eyebrow">Non-Invasive</div>
+          <h3>Hyaluron <em>Pen</em></h3>
+          <p>The Hyaluron Pen is a non-invasive, needle-free method that uses pressure to inject active ingredients into the skin — including hyaluronic acid, vitamin C, retinol, amino acids, and vitamins.</p>
+          <p>This system is efficient and less intrusive than other methods to improve skin appearance. It is absorbed subcutaneously, settling evenly in the treated area.</p>
+          <div class="treatment-areas">
+            <h4>Areas Treated</h4>
+            <div class="areas-list">
+              <span class="tag">Eye Contour</span>
+              <span class="tag">Eyelids</span>
+              <span class="tag">Forehead</span>
+              <span class="tag">Between Eyebrows</span>
+              <span class="tag">Jaw</span>
+              <span class="tag">Double Chin</span>
+              <span class="tag">Cheeks</span>
+              <span class="tag">Lips</span>
+              <span class="tag">Neck</span>
+              <span class="tag">Décolleté</span>
+            </div>
+          </div>
+          <div style="margin-top:1.5rem;"><a href="contact.html" class="btn-primary">Book This Treatment</a></div>
+        </div>
+      </div>
+
+      <!-- FACE LIFT -->
+      <div class="treatment-detail reverse reveal">
+        <div class="treatment-visual-box">
+          <span class="big-emoji">🔊</span>
+          <div class="service-tags" style="justify-content:center;">
+            <span class="tag">Ultrasound</span>
+            <span class="tag">Collagen Boost</span>
+          </div>
+        </div>
+        <div class="treatment-content">
+          <div class="eyebrow">Lifting Treatment</div>
+          <h3>Face Lift <em>Treatment</em></h3>
+          <p>This treatment stimulates collagen and elastin production in the deep layers of the skin using ultrasound technology. It is a very precise technique — the only ultrasound treatment of its kind.</p>
+          <p>While decreasing swelling and inflammation by draining the facial lymph nodes, it also exercises the facial muscles. Fine lines and wrinkles diminish, and skin plumpness increases with improved muscle tone.</p>
+          <div class="service-tags">
+            <span class="tag">Ultrasound</span>
+            <span class="tag">Collagen & Elastin</span>
+            <span class="tag">Anti-Wrinkle</span>
+            <span class="tag">Lymph Drainage</span>
+          </div>
+          <div style="margin-top:1.5rem;"><a href="contact.html" class="btn-primary">Book This Treatment</a></div>
+        </div>
+      </div>
+
+      <!-- LED PHOTOTHERAPY -->
+      <div class="treatment-detail reveal">
+        <div class="treatment-visual-box">
+          <span class="big-emoji">💡</span>
+          <div class="service-tags" style="justify-content:center;">
+            <span class="tag">LED Light</span>
+            <span class="tag">Collagen Stimulation</span>
+          </div>
+        </div>
+        <div class="treatment-content">
+          <div class="eyebrow">Light Therapy</div>
+          <h3>LED <em>Phototherapy</em></h3>
+          <p>LED phototherapy uses different colored light wavelengths to treat various skin conditions including acne, wrinkles, and blemishes. The treatment penetrates the deepest layers of the skin and stimulates the production of collagen and elastin.</p>
+          <div class="service-tags">
+            <span class="tag">Treats Acne</span>
+            <span class="tag">Reduces Wrinkles</span>
+            <span class="tag">Blemish Treatment</span>
+            <span class="tag">Deep Penetration</span>
+          </div>
+          <div style="margin-top:1.5rem;"><a href="contact.html" class="btn-primary">Book This Treatment</a></div>
+        </div>
+      </div>
+
+      <!-- CUPPING -->
+      <div class="treatment-detail reverse reveal">
+        <div class="treatment-visual-box">
+          <span class="big-emoji">🫙</span>
+          <div class="service-tags" style="justify-content:center;">
+            <span class="tag">Therapeutic</span>
+            <span class="tag">Muscle Recovery</span>
+          </div>
+        </div>
+        <div class="treatment-content">
+          <div class="eyebrow">Therapeutic Massage</div>
+          <h3>Cupping <em>Massage</em></h3>
+          <p>Cupping massage is a therapeutic technique used to relieve muscle tension, improve blood and lymphatic circulation, and reduce pain.</p>
+          <p>Suction cups are placed on the skin creating a vacuum that draws skin and underlying tissues into the cup. This increases blood and lymph circulation to the treated area, helping reduce inflammation and improve muscle recovery.</p>
+          <div class="service-tags">
+            <span class="tag">Muscle Relief</span>
+            <span class="tag">Circulation</span>
+            <span class="tag">Anti-Inflammation</span>
+            <span class="tag">Lymph Drainage</span>
+          </div>
+          <div style="margin-top:1.5rem;"><a href="contact.html" class="btn-primary">Book This Treatment</a></div>
+        </div>
+      </div>
+
+      <!-- BACK EXFOLIATION -->
+      <div class="treatment-detail reveal">
+        <div class="treatment-visual-box">
+          <span class="big-emoji">🌿</span>
+          <div class="service-tags" style="justify-content:center;">
+            <span class="tag">Back Scrub</span>
+            <span class="tag">Exfoliation</span>
+          </div>
+        </div>
+        <div class="treatment-content">
+          <div class="eyebrow">Body Treatment</div>
+          <h3>Back <em>Exfoliation</em></h3>
+          <p>A treatment designed to remove dead skin cells from the back and improve its appearance and smoothness. This procedure helps prevent the appearance of acne on the back.</p>
+          <p>The antioxidants and added products heal cracked, itchy, and dry skin. It removes buildup of dirt, oil, keratin, and dead skin cells — leaving your back smooth and refreshed.</p>
+          <div class="service-tags">
+            <span class="tag">Acne Prevention</span>
+            <span class="tag">Smoothing</span>
+            <span class="tag">Deep Cleanse</span>
+            <span class="tag">Antioxidants</span>
+          </div>
+          <div style="margin-top:1.5rem;"><a href="contact.html" class="btn-primary">Book This Treatment</a></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <h2>Ready for a Transformation?</h2>
+    <p>Our specialists will recommend the best treatments for your skin type and goals.</p>
+    <a href="contact.html" class="btn-white">Book a Consultation →</a>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">The Bubble Room</div>
+        <p>Beauty & Spa Studio — Your wellness, our priority.</p>
+        <div class="social-links" style="margin-top:1rem;">
+          <a href="https://www.instagram.com/the.bubbleroom/" target="_blank" class="social-link">📸</a>
+          <a href="https://wa.me/19592770042" target="_blank" class="social-link">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Treatments</h4>
+        <ul>
+          <li><a href="treatments.html">Dermaplaning</a></li>
+          <li><a href="treatments.html">BB Glow</a></li>
+          <li><a href="treatments.html">Hyaluron Pen</a></li>
+          <li><a href="treatments.html">LED Phototherapy</a></li>
+          <li><a href="treatments.html">Cupping Massage</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:9592770042">959-277-0042</a></li>
+          <li><a href="https://www.instagram.com/the.bubbleroom/">@the.bubbleroom</a></li>
+          <li><a href="contact.html">Book Now</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 The Bubble Room Beauty & Spa Studio.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
